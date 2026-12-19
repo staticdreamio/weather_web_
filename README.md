@@ -14,8 +14,8 @@ A Flask-based web application that provides weather information using the OpenWe
 
 1. Clone the repository:
 ```bash
-git clone <your-repo-url>
-cd weather_web
+git clone https://github.com/staticdreamio/weather_web_.git
+cd weather_web_
 ```
 
 2. Create a virtual environment:
